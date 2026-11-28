@@ -28,7 +28,9 @@
 
 # \## Relevancia clínica
 
-# (Pendiente: integrante médico)
+# Con el presente estudio se busca identificar posibles relaciones entre la expresión de 
+genes desconocidos y la urea presente en plasma posterior a la realización de actividad
+física vigorosa.
 
 # 
 
