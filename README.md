@@ -68,3 +68,4 @@
 
 # Este proyecto usa la licencia MIT.
 
+#Con que datos vamos a realizar el análisis?
