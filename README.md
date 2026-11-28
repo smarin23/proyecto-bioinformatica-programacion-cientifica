@@ -62,7 +62,7 @@ física vigorosa.
 
 # \- Sahyra Marín
 
-# \- (agregar los demás usuarios de GitHub)
+# \- Gerardo Aguilar
 
 # 
 
@@ -70,4 +70,3 @@ física vigorosa.
 
 # Este proyecto usa la licencia MIT.
 
-#Con que datos vamos a realizar el análisis?
