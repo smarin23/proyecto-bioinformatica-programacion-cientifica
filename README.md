@@ -1,2 +1,70 @@
-# proyecto-bioinformatica-programacion-cientifica
-Proyecto de bioinformática y programación científica: análisis de una secuencia de ADN (conteo de bases A, T, C, G y porcentaje de GC).
+# \# Proyecto Bioinformática-Programación Científica
+
+# 
+
+# \## Descripción
+
+# Proyecto de bioinformática que calcula el contenido de GC de la secuencia de ADN de un gen, usando el lenguaje R.
+
+# 
+
+# \## Objetivos
+
+# \- Obtener la secuencia de ADN de un gen.
+
+# \- Contar las bases A, T, C y G.
+
+# \- Calcular el porcentaje de GC.
+
+# \- Practicar el trabajo colaborativo con Git y GitHub.
+
+# 
+
+# \## Contexto biológico
+
+# (Pendiente: integrante biomédico)
+
+# 
+
+# \## Relevancia clínica
+
+# (Pendiente: integrante médico)
+
+# 
+
+# \## Fundamento químico: ¿qué es el contenido de GC?
+
+# (Pendiente: integrante químico)
+
+# 
+
+# \## Estructura del repositorio
+
+# \- data/: secuencia de ADN a analizar
+
+# \- scripts/: código en R
+
+# \- results/: tablas y gráficos de resultados
+
+# \- documentacion/: documentos adicionales
+
+# 
+
+# \## Instrucciones de uso
+
+# (Pendiente: integrante de ciencias computacionales)
+
+# 
+
+# \## Integrantes
+
+# \- Sahyra Marín
+
+# \- (agregar los demás usuarios de GitHub)
+
+# 
+
+# \## Licencia
+
+# Este proyecto usa la licencia MIT.
+
