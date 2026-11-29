@@ -62,6 +62,7 @@ física vigorosa.
 
 \- Gerardo Aguilar
 
+\- Celia Bautista
 # 
 
 #### \## Licencia
