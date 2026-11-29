@@ -35,7 +35,7 @@ física vigorosa.
 # 
 
 ##### \## Fundamento químico: 
-
+#Tomando en cuenta el valor de urea serica después de la actividad física vigorosa, se pretende identificar los genes que pudieran estar activos durante o después de la actividad física vigorosa o bien que se pudieran ver afectados por esta.
 # 
 
 ### \## Estructura del repositorio
