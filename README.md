@@ -1,72 +1,70 @@
-# \# Proyecto Bioinformática-Programación Científica
+### \# Proyecto Bioinformática-Programación Científica
 
-# 
 
-# \## Descripción
 
-# Proyecto de bioinformática que calcula el contenido de GC de la secuencia de ADN de un gen, usando el lenguaje R.
+#### \## Descripción
 
-# 
+###### Exploración básica de un conjunto de datos de pacientes que incluye
 
-# \## Objetivos
+###### variables clínicas, de laboratorio y de expresión génica.
 
-# \- Obtener la secuencia de ADN de un gen.
+### 
 
-# \- Contar las bases A, T, C y G.
+#### \## Objetivos
 
-# \- Calcular el porcentaje de GC.
+1. ###### \- Describir las variables clínicas, de laboratorio y de expresión génica del conjunto de datos.
+2. ###### \- Calcular estadísticas sencillas con R (número de pacientes, edad promedio, grupos de tratamiento).
+3. ###### \- Practicar el trabajo colaborativo con ramas en Git y GitHub.
 
-# \- Practicar el trabajo colaborativo con Git y GitHub.
 
-# 
 
-# \## Contexto biológico
+##### \## Contexto biológico
 
-# (Pendiente: integrante biomédico)
+###### (Pendiente: integrante biomédico)
 
-# 
+##### 
 
-# \## Relevancia clínica
+##### \## Relevancia clínica
 
-# Con el presente estudio se busca identificar posibles relaciones entre la expresión de 
+###### Con el presente estudio se busca identificar posibles relaciones entre la expresión de
+
 genes desconocidos y la urea presente en plasma posterior a la realización de actividad
 física vigorosa.
+---
 
 # 
 
-# \## Fundamento químico: ¿qué es el contenido de GC?
-
-# (Pendiente: integrante químico)
+##### \## Fundamento químico: 
 
 # 
 
-# \## Estructura del repositorio
+### \## Estructura del repositorio
 
-# \- data/: secuencia de ADN a analizar
+###### \- data/: secuencia de ADN a analizar
 
-# \- scripts/: código en R
+###### \- scripts/: código en R
 
-# \- results/: tablas y gráficos de resultados
+###### \- results/: tablas y gráficos de resultados
 
-# \- documentacion/: documentos adicionales
+###### \- documentacion/: documentos adicionales
+
+##### 
+
+##### \## Instrucciones de uso
+
+###### (Pendiente: integrante de ciencias computacionales)
+
+#### 
+
+#### \## Integrantes
+
+\- Sahyra Marín
+
+\- Gerardo Aguilar
 
 # 
 
-# \## Instrucciones de uso
+#### \## Licencia
 
-# (Pendiente: integrante de ciencias computacionales)
-
-# 
-
-# \## Integrantes
-
-# \- Sahyra Marín
-
-# \- Gerardo Aguilar
-
-# 
-
-# \## Licencia
-
-# Este proyecto usa la licencia MIT.
+#### Este proyecto usa la licencia MIT.
 
